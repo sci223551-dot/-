@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - يشفين</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script src="script.js"></script>
+<body>
+    <header>
+        <div class="container">
+            <h1>يشفين</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="booking.html">حجز موعد</a></li>
+                    <li><a href="doctors.html">الأطباء</a></li>
+                    <li><a href="departments.html">الأقسام</a></li>
+                    <li><a href="emergency.html">الطوارئ</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>اتصل بنا</h2>
+        
+        <div class="contact-info">
+            <div class="service-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/3059/3059518.png" alt="هاتف" style="width:60px;height:60px;">
+                <h3>هاتف المستشفى</h3>
+                <p>0923456789</p>
+                <a href="tel:0123456789" class="btn">اتصال</a>
+            </div>
+            
+            <div class="service-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="بريد إلكتروني" style="width:60px;height:60px;">
+                <h3>البريد الإلكتروني</h3>
+                <p>info@omu.edu.ly</p>
+                <a href="mailto:info@yeshfin.com" class="btn">إرسال بريد</a>
+            </div>
+            
+            <div class="service-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="موقع" style="width:60px;height:60px;">
+                <h3>عنوان المستشفى</h3>
+                <p>حي الزيتونة، البيضاء، ليبيا</p>
+                <a href="https://maps.google.com?q=حي+الزيتونة،+البيضاء،+ليبيا" target="_blank" class="btn">عرض الخريطة</a>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h3>أرسل لنا رسالة</h3>
+            <form action="thank-you.html" method="GET">
+                <div class="form-group">
+                    <label for="name">الاسم:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">الموضوع:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">الرسالة:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">إرسال الرسالة</button>
+            </form>
+        </div>
+        
+        <div class="card">
+            <h3>ساعات العمل</h3>
+            <ul>
+                <li>الأحد - الخميس: 8 صباحاً - 10 مساءً</li>
+                <li>الجمعة: 4 مساءً - 10 مساءً</li>
+                <li>السبت: 10 صباحاً - 10 مساءً</li>
+                <li>خدمة الطوارئ: 24 ساعة</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p> 2025 مستشفى يشفين. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+</body>
+</html>

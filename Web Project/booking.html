@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز موعد - يشفين</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script src="script.js"></script>
+<body>
+    <header>
+        <div class="container">
+            <h1>يشفين</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="booking.html">حجز موعد</a></li>
+                    <li><a href="doctors.html">الأطباء</a></li>
+                    <li><a href="departments.html">الأقسام</a></li>
+                    <li><a href="emergency.html">الطوارئ</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>حجز موعد</h2>
+            
+               <form id="booking-form" action="thank-you.html">
+                    <div class="form-group">
+                       <label for="name">الاسم الكامل:</label>
+                       <input type="text" id="name" name="name" required>
+                   </div>
+                   <div class="form-group">
+                       <label for="phone">رقم الهاتف:</label>
+                       <input type="tel" id="phone" name="phone" required>
+                   </div>
+                   <div class="form-group">
+                       <label for="department">القسم:</label>
+                       <select id="department" name="department" required>
+                           <option value="">اختر القسم</option>
+                           <option value="cardiology">أمراض القلب</option>
+                           <option value="neurology">الأعصاب</option>
+                           <option value="orthopedics">العظام</option>
+                           <option value="pediatrics">طب الأطفال</option>
+                       </select>
+                   </div>
+                   <div class="form-group">
+                       <label for="doctor">الطبيب:</label>
+                       <select id="doctor" name="doctor" required>
+                           <option value="">اختر الطبيب</option>
+                           <option value="dr-mohamed">د. حسن شماطه - أمراض القلب</option>
+                           <option value="dr-hassan">د. حسن ابراهيم - الأعصاب</option>
+                           <option value="dr-radwan">د. حسن الحاسي - العظام</option>
+                           <option value="dr-mansour">د. حسن حسن - طب الأطفال</option>
+                       </select>
+                   </div>
+                   <div class="form-group">
+                       <label for="date">التاريخ:</label>
+                       <input type="date" id="date" name="date" required>
+                   </div>
+                   <button type="submit" class="btn">تأكيد الحجز</button>
+               </form>
+              
+           </section>
+
+
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p> 2025 مستشفى يشفين. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+</body>
+</html>
